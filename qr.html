@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>QR Toolkit</title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+
+<div class="navbar">
+<div class="logo">CHAOS SUITE</div>
+<div class="navlinks">
+<a href="index.html">Home</a>
+<a href="visualizer.html">Visualizer</a>
+<a href="qr.html">QR Toolkit</a>
+<a href="useless.html">Chaos Lab</a>
+</div>
+</div>
+
+
+<section class="hero">
+<h1>📱 QR TOOLKIT</h1>
+<p>Generate QR codes for links, contacts, WiFi credentials, and batches. Because square-shaped data apparently won the future.</p>
+</section>
+
+<div style="padding:20px;text-align:center;">
+
+<input id="qrInput" placeholder="Enter text or URL">
+<button class="big-button" onclick="generateQR()">Generate QR</button>
+
+<div id="qrCode"></div>
+
+<h2>Batch Generator</h2>
+<textarea id="batchInput" rows="10"></textarea>
+<br>
+<button class="big-button" onclick="batchGenerate()">Generate Batch</button>
+
+<div id="batchResults" class="qr-grid"></div>
+
+<h2>Contact QR</h2>
+<input id="contactName" placeholder="Name">
+<input id="contactPhone" placeholder="Phone">
+<br>
+<button class="big-button" onclick="generateContact()">Generate Contact</button>
+
+</div>
+
+<script src="qr.js"></script>
+</body>
+</html>

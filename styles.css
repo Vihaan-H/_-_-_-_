@@ -1,0 +1,157 @@
+
+:root{
+--bg1:#050510;
+--bg2:#0d1025;
+--glass:rgba(255,255,255,0.08);
+--border:rgba(255,255,255,0.15);
+--text:#f4f7ff;
+--accent:#00f0ff;
+}
+
+*{
+box-sizing:border-box;
+}
+
+body{
+margin:0;
+font-family:Inter,Arial,sans-serif;
+background:
+radial-gradient(circle at top left,#18204a,transparent 30%),
+radial-gradient(circle at bottom right,#0d4b5c,transparent 25%),
+linear-gradient(135deg,var(--bg1),var(--bg2));
+color:var(--text);
+min-height:100vh;
+overflow-x:hidden;
+}
+
+.navbar{
+position:sticky;
+top:0;
+z-index:1000;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:16px 28px;
+backdrop-filter:blur(18px);
+background:rgba(0,0,0,0.35);
+border-bottom:1px solid var(--border);
+}
+
+.logo{
+font-size:1.3rem;
+font-weight:700;
+letter-spacing:2px;
+}
+
+.navlinks{
+display:flex;
+gap:18px;
+flex-wrap:wrap;
+}
+
+.navlinks a{
+text-decoration:none;
+color:white;
+padding:10px 18px;
+border-radius:14px;
+background:var(--glass);
+transition:0.25s;
+}
+
+.navlinks a:hover{
+transform:translateY(-3px) scale(1.04);
+background:rgba(0,240,255,0.18);
+box-shadow:0 0 20px rgba(0,240,255,0.4);
+}
+
+.hero{
+padding:90px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:10px;
+text-shadow:0 0 30px rgba(0,240,255,0.5);
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+opacity:0.85;
+line-height:1.7;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:24px;
+padding:35px;
+}
+
+.card{
+padding:25px;
+border-radius:28px;
+background:var(--glass);
+border:1px solid var(--border);
+backdrop-filter:blur(14px);
+transition:0.25s;
+box-shadow:0 10px 40px rgba(0,0,0,0.25);
+}
+
+.card:hover{
+transform:translateY(-6px);
+box-shadow:0 0 30px rgba(0,240,255,0.2);
+}
+
+.big-button{
+padding:14px 24px;
+border:none;
+border-radius:18px;
+background:linear-gradient(135deg,#00f0ff,#7b61ff);
+color:white;
+font-weight:bold;
+cursor:pointer;
+margin:8px;
+}
+
+input,textarea{
+width:min(700px,90%);
+padding:14px;
+margin:8px;
+border-radius:14px;
+border:1px solid var(--border);
+background:rgba(255,255,255,0.08);
+color:white;
+}
+
+canvas{
+display:block;
+margin:auto;
+max-width:100%;
+}
+
+#terminal{
+height:240px;
+overflow:auto;
+background:black;
+padding:14px;
+font-family:monospace;
+margin:20px;
+border-radius:18px;
+color:#00ff99;
+border:1px solid rgba(0,255,153,0.3);
+}
+
+.qr-grid{
+display:flex;
+flex-wrap:wrap;
+gap:18px;
+padding:20px;
+}
+
+.footer{
+padding:30px;
+text-align:center;
+opacity:0.65;
+}
